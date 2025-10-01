@@ -1,0 +1,8 @@
+#!/bin/bash
+# Pre-removal script
+
+set -e
+
+echo "Removing CP Tool..."
+
+exit 0

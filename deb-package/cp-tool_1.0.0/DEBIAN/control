@@ -1,0 +1,17 @@
+Package: cp-tool
+Version: 1.0.0
+Section: electronics
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.8), python3-pip, python3-venv, python3-pyqt5, libxcb-xinerama0, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0
+Maintainer: CP Tool Developer <support@cp-tool.com>
+Description: ESP32 Serial Monitor and Flasher
+ CP Tool is a comprehensive application for serial communication
+ and ESP32 device flashing on Linux systems.
+ .
+ Features:
+  - Real-time serial monitor with color support
+  - ESP32 firmware flashing capability
+  - Automatic device detection
+  - Resizable pop-out terminal
+  - Adjustable font sizes

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(update-desktop-database:*)",
+      "Bash(xdg-mime query:*)",
+      "Bash(gio set:*)",
+      "Bash(dpkg-deb:*)",
+      "Read(//home/kon/Downloads/**)",
+      "Bash(gtk-update-icon-cache:*)",
+      "Bash(sudo dpkg:*)",
+      "Read(//usr/share/applications/**)",
+      "Bash(tree:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(pip install:*)",
+      "Bash(dpkg:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

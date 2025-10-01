@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CP Tool
+Comment=Serial communication and ESP32 flashing tool
+Exec=/opt/cp-tool/run.sh
+Icon=cp-tool
+Terminal=false
+Categories=Development;Electronics;Utility;
+Keywords=cp;esp32;serial;flash;monitor;arduino;
+StartupNotify=false
+StartupWMClass=cp-tool
+X-GNOME-SingleWindow=false
