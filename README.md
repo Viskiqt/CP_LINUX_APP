@@ -118,12 +118,3 @@ rm ~/Desktop/CP-Tool.desktop
 
 ### "esptool not found" when flashing
 - Install esptool: `pip install esptool` or in virtual environment
-
-## License
-
-© 2025 - CP Tool
-
-## Support
-
-For issues and feature requests, please contact the developer.
-# CP_LINUX_APP
